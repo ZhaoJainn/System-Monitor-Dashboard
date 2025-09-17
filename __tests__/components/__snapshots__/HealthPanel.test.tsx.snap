@@ -1,0 +1,2488 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`HealthPanel 无障碍性测试 > 应该支持键盘导航 1`] = `
+<body>
+  <div>
+    <div
+      class="bg-secondary-bg rounded-lg border border-border-color p-6"
+    >
+      <div
+        class="flex items-center justify-between mb-6"
+      >
+        <h2
+          aria-level="2"
+          class="text-xl font-semibold text-text-primary"
+          role="heading"
+        >
+          系统健康面板
+        </h2>
+        <div
+          class="flex items-center space-x-4"
+        >
+          <div
+            class="flex items-center space-x-2"
+          >
+            <div
+              class="w-4 h-4 rounded-full bg-success-green"
+            />
+            <span
+              class="text-sm font-medium text-success-green"
+            >
+              健康
+            </span>
+          </div>
+          <div
+            class="flex items-center space-x-2"
+          >
+            <span
+              class="text-sm text-text-secondary"
+            >
+              负载均衡:
+            </span>
+            <span
+              class="text-sm font-medium text-success-green"
+            >
+              均衡
+            </span>
+          </div>
+          <span
+            class="text-xs text-text-secondary"
+          >
+            更新: 
+            18:30:00
+          </span>
+        </div>
+      </div>
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+      >
+        <div
+          class="bg-primary-bg rounded-lg p-4 border border-border-color"
+        >
+          <div
+            class="flex items-center justify-between mb-2"
+          >
+            <h3
+              class="text-sm font-medium text-text-primary"
+            >
+              CPU 使用率
+            </h3>
+            <div
+              class="w-3 h-3 rounded-full bg-success-green"
+            />
+          </div>
+          <div
+            class="space-y-1"
+          >
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                当前:
+              </span>
+              <span
+                class="text-success-green"
+              >
+                50.0%
+              </span>
+            </div>
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                平均:
+              </span>
+              <span
+                class="text-text-primary"
+              >
+                50.0%
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-primary-bg rounded-lg p-4 border border-border-color"
+        >
+          <div
+            class="flex items-center justify-between mb-2"
+          >
+            <h3
+              class="text-sm font-medium text-text-primary"
+            >
+              内存使用率
+            </h3>
+            <div
+              class="w-3 h-3 rounded-full bg-success-green"
+            />
+          </div>
+          <div
+            class="space-y-1"
+          >
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                当前:
+              </span>
+              <span
+                class="text-success-green"
+              >
+                60.0%
+              </span>
+            </div>
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                平均:
+              </span>
+              <span
+                class="text-text-primary"
+              >
+                60.0%
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-primary-bg rounded-lg p-4 border border-border-color"
+        >
+          <div
+            class="flex items-center justify-between mb-2"
+          >
+            <h3
+              class="text-sm font-medium text-text-primary"
+            >
+              磁盘使用率
+            </h3>
+            <div
+              class="w-3 h-3 rounded-full bg-success-green"
+            />
+          </div>
+          <div
+            class="space-y-1"
+          >
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                当前:
+              </span>
+              <span
+                class="text-success-green"
+              >
+                70.0%
+              </span>
+            </div>
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                平均:
+              </span>
+              <span
+                class="text-text-primary"
+              >
+                70.0%
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-primary-bg rounded-lg p-4 border border-border-color"
+        >
+          <div
+            class="flex items-center justify-between mb-2"
+          >
+            <h3
+              class="text-sm font-medium text-text-primary"
+            >
+              网络 I/O
+            </h3>
+            <div
+              class="w-3 h-3 rounded-full bg-success-green"
+            />
+          </div>
+          <div
+            class="space-y-1"
+          >
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                入站:
+              </span>
+              <span
+                class="text-success-green"
+              >
+                10.0 MB/s
+              </span>
+            </div>
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                出站:
+              </span>
+              <span
+                class="text-success-green"
+              >
+                15.0 MB/s
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-primary-bg rounded-lg p-4 border border-border-color"
+        >
+          <div
+            class="flex items-center justify-between mb-2"
+          >
+            <h3
+              class="text-sm font-medium text-text-primary"
+            >
+              平均负载
+            </h3>
+            <div
+              class="w-3 h-3 rounded-full bg-success-green"
+            />
+          </div>
+          <div
+            class="space-y-1"
+          >
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                当前:
+              </span>
+              <span
+                class="text-success-green"
+              >
+                1.50
+              </span>
+            </div>
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                平均:
+              </span>
+              <span
+                class="text-text-primary"
+              >
+                1.50
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-primary-bg rounded-lg p-4 border border-border-color"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary mb-2"
+          >
+            系统概览
+          </h3>
+          <div
+            class="space-y-1"
+          >
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                在线服务器:
+              </span>
+              <span
+                class="text-success-green"
+              >
+                3
+              </span>
+            </div>
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                运行任务:
+              </span>
+              <span
+                class="text-accent-blue"
+              >
+                5
+              </span>
+            </div>
+            <div
+              class="flex justify-between text-sm"
+            >
+              <span
+                class="text-text-secondary"
+              >
+                活跃告警:
+              </span>
+              <span
+                class="text-warning-yellow"
+              >
+                3
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+`;
+
+exports[`HealthPanel 无障碍性测试 > 应该有适当的语义化 HTML 结构 1`] = `
+<div>
+  <div
+    class="bg-secondary-bg rounded-lg border border-border-color p-6"
+  >
+    <div
+      class="flex items-center justify-between mb-6"
+    >
+      <h2
+        aria-level="2"
+        class="text-xl font-semibold text-text-primary"
+        role="heading"
+      >
+        系统健康面板
+      </h2>
+      <div
+        class="flex items-center space-x-4"
+      >
+        <div
+          class="flex items-center space-x-2"
+        >
+          <div
+            class="w-4 h-4 rounded-full bg-success-green"
+          />
+          <span
+            class="text-sm font-medium text-success-green"
+          >
+            健康
+          </span>
+        </div>
+        <div
+          class="flex items-center space-x-2"
+        >
+          <span
+            class="text-sm text-text-secondary"
+          >
+            负载均衡:
+          </span>
+          <span
+            class="text-sm font-medium text-success-green"
+          >
+            均衡
+          </span>
+        </div>
+        <span
+          class="text-xs text-text-secondary"
+        >
+          更新: 
+          18:30:00
+        </span>
+      </div>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+    >
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            CPU 使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              50.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              50.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            内存使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              60.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              60.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            磁盘使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              70.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              70.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            网络 I/O
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              入站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              10.0 MB/s
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              出站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              15.0 MB/s
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            平均负载
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              1.50
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              1.50
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <h3
+          class="text-sm font-medium text-text-primary mb-2"
+        >
+          系统概览
+        </h3>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              在线服务器:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              3
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              运行任务:
+            </span>
+            <span
+              class="text-accent-blue"
+            >
+              5
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              活跃告警:
+            </span>
+            <span
+              class="text-warning-yellow"
+            >
+              3
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`HealthPanel 无障碍性测试 > 应该有适当的颜色对比度类名 1`] = `
+<div>
+  <div
+    class="bg-secondary-bg rounded-lg border border-border-color p-6"
+  >
+    <div
+      class="flex items-center justify-between mb-6"
+    >
+      <h2
+        aria-level="2"
+        class="text-xl font-semibold text-text-primary"
+        role="heading"
+      >
+        系统健康面板
+      </h2>
+      <div
+        class="flex items-center space-x-4"
+      >
+        <div
+          class="flex items-center space-x-2"
+        >
+          <div
+            class="w-4 h-4 rounded-full bg-success-green"
+          />
+          <span
+            class="text-sm font-medium text-success-green"
+          >
+            健康
+          </span>
+        </div>
+        <div
+          class="flex items-center space-x-2"
+        >
+          <span
+            class="text-sm text-text-secondary"
+          >
+            负载均衡:
+          </span>
+          <span
+            class="text-sm font-medium text-success-green"
+          >
+            均衡
+          </span>
+        </div>
+        <span
+          class="text-xs text-text-secondary"
+        >
+          更新: 
+          18:30:00
+        </span>
+      </div>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+    >
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            CPU 使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              50.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              50.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            内存使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              60.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              60.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            磁盘使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              70.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              70.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            网络 I/O
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              入站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              10.0 MB/s
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              出站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              15.0 MB/s
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            平均负载
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              1.50
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              1.50
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <h3
+          class="text-sm font-medium text-text-primary mb-2"
+        >
+          系统概览
+        </h3>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              在线服务器:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              3
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              运行任务:
+            </span>
+            <span
+              class="text-accent-blue"
+            >
+              5
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              活跃告警:
+            </span>
+            <span
+              class="text-warning-yellow"
+            >
+              3
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`HealthPanel 组件快照测试 > 应该正确显示严重状态 1`] = `
+<div>
+  <div
+    class="bg-secondary-bg rounded-lg border border-border-color p-6"
+  >
+    <div
+      class="flex items-center justify-between mb-6"
+    >
+      <h2
+        aria-level="2"
+        class="text-xl font-semibold text-text-primary"
+        role="heading"
+      >
+        系统健康面板
+      </h2>
+      <div
+        class="flex items-center space-x-4"
+      >
+        <div
+          class="flex items-center space-x-2"
+        >
+          <div
+            class="w-4 h-4 rounded-full bg-error-red"
+          />
+          <span
+            class="text-sm font-medium text-error-red"
+          >
+            严重
+          </span>
+        </div>
+        <div
+          class="flex items-center space-x-2"
+        >
+          <span
+            class="text-sm text-text-secondary"
+          >
+            负载均衡:
+          </span>
+          <span
+            class="text-sm font-medium text-success-green"
+          >
+            均衡
+          </span>
+        </div>
+        <span
+          class="text-xs text-text-secondary"
+        >
+          更新: 
+          18:30:00
+        </span>
+      </div>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+    >
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            CPU 使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              95.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              95.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            内存使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              98.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              98.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            磁盘使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              99.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              99.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            网络 I/O
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              入站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              250.0 MB/s
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              出站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              280.0 MB/s
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            平均负载
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              5.00
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              5.00
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <h3
+          class="text-sm font-medium text-text-primary mb-2"
+        >
+          系统概览
+        </h3>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              在线服务器:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              3
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              运行任务:
+            </span>
+            <span
+              class="text-accent-blue"
+            >
+              5
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              活跃告警:
+            </span>
+            <span
+              class="text-warning-yellow"
+            >
+              3
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`HealthPanel 组件快照测试 > 应该正确显示健康状态 1`] = `
+<div>
+  <div
+    class="bg-secondary-bg rounded-lg border border-border-color p-6"
+  >
+    <div
+      class="flex items-center justify-between mb-6"
+    >
+      <h2
+        aria-level="2"
+        class="text-xl font-semibold text-text-primary"
+        role="heading"
+      >
+        系统健康面板
+      </h2>
+      <div
+        class="flex items-center space-x-4"
+      >
+        <div
+          class="flex items-center space-x-2"
+        >
+          <div
+            class="w-4 h-4 rounded-full bg-warning-yellow"
+          />
+          <span
+            class="text-sm font-medium text-warning-yellow"
+          >
+            警告
+          </span>
+        </div>
+        <div
+          class="flex items-center space-x-2"
+        >
+          <span
+            class="text-sm text-text-secondary"
+          >
+            负载均衡:
+          </span>
+          <span
+            class="text-sm font-medium text-warning-yellow"
+          >
+            倾斜
+          </span>
+        </div>
+        <span
+          class="text-xs text-text-secondary"
+        >
+          更新: 
+          18:30:00
+        </span>
+      </div>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+    >
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            CPU 使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              80.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              80.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            内存使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              85.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              85.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            磁盘使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              90.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              90.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            网络 I/O
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              入站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              150.0 MB/s
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              出站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              180.0 MB/s
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            平均负载
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              3.50
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              3.50
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <h3
+          class="text-sm font-medium text-text-primary mb-2"
+        >
+          系统概览
+        </h3>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              在线服务器:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              3
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              运行任务:
+            </span>
+            <span
+              class="text-accent-blue"
+            >
+              5
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              活跃告警:
+            </span>
+            <span
+              class="text-warning-yellow"
+            >
+              3
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`HealthPanel 组件快照测试 > 应该正确显示系统概览数据 1`] = `
+<div>
+  <div
+    class="bg-secondary-bg rounded-lg border border-border-color p-6"
+  >
+    <div
+      class="flex items-center justify-between mb-6"
+    >
+      <h2
+        aria-level="2"
+        class="text-xl font-semibold text-text-primary"
+        role="heading"
+      >
+        系统健康面板
+      </h2>
+      <div
+        class="flex items-center space-x-4"
+      >
+        <div
+          class="flex items-center space-x-2"
+        >
+          <div
+            class="w-4 h-4 rounded-full bg-success-green"
+          />
+          <span
+            class="text-sm font-medium text-success-green"
+          >
+            健康
+          </span>
+        </div>
+        <div
+          class="flex items-center space-x-2"
+        >
+          <span
+            class="text-sm text-text-secondary"
+          >
+            负载均衡:
+          </span>
+          <span
+            class="text-sm font-medium text-success-green"
+          >
+            均衡
+          </span>
+        </div>
+        <span
+          class="text-xs text-text-secondary"
+        >
+          更新: 
+          18:30:00
+        </span>
+      </div>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+    >
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            CPU 使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              50.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              50.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            内存使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              60.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              60.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            磁盘使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              70.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              70.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            网络 I/O
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              入站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              10.0 MB/s
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              出站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              15.0 MB/s
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            平均负载
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              1.50
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              1.50
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <h3
+          class="text-sm font-medium text-text-primary mb-2"
+        >
+          系统概览
+        </h3>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              在线服务器:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              5
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              运行任务:
+            </span>
+            <span
+              class="text-accent-blue"
+            >
+              10
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              活跃告警:
+            </span>
+            <span
+              class="text-warning-yellow"
+            >
+              5
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`HealthPanel 组件快照测试 > 应该正确渲染健康状态面板 1`] = `
+<div>
+  <div
+    class="bg-secondary-bg rounded-lg border border-border-color p-6"
+  >
+    <div
+      class="flex items-center justify-between mb-6"
+    >
+      <h2
+        aria-level="2"
+        class="text-xl font-semibold text-text-primary"
+        role="heading"
+      >
+        系统健康面板
+      </h2>
+      <div
+        class="flex items-center space-x-4"
+      >
+        <div
+          class="flex items-center space-x-2"
+        >
+          <div
+            class="w-4 h-4 rounded-full bg-success-green"
+          />
+          <span
+            class="text-sm font-medium text-success-green"
+          >
+            健康
+          </span>
+        </div>
+        <div
+          class="flex items-center space-x-2"
+        >
+          <span
+            class="text-sm text-text-secondary"
+          >
+            负载均衡:
+          </span>
+          <span
+            class="text-sm font-medium text-success-green"
+          >
+            均衡
+          </span>
+        </div>
+        <span
+          class="text-xs text-text-secondary"
+        >
+          更新: 
+          18:30:00
+        </span>
+      </div>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+    >
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            CPU 使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              50.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              50.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            内存使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              60.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              60.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            磁盘使用率
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              70.0%
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              70.0%
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            网络 I/O
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              入站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              10.0 MB/s
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              出站:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              15.0 MB/s
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <div
+          class="flex items-center justify-between mb-2"
+        >
+          <h3
+            class="text-sm font-medium text-text-primary"
+          >
+            平均负载
+          </h3>
+          <div
+            class="w-3 h-3 rounded-full bg-success-green"
+          />
+        </div>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              当前:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              1.50
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              平均:
+            </span>
+            <span
+              class="text-text-primary"
+            >
+              1.50
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-primary-bg rounded-lg p-4 border border-border-color"
+      >
+        <h3
+          class="text-sm font-medium text-text-primary mb-2"
+        >
+          系统概览
+        </h3>
+        <div
+          class="space-y-1"
+        >
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              在线服务器:
+            </span>
+            <span
+              class="text-success-green"
+            >
+              3
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              运行任务:
+            </span>
+            <span
+              class="text-accent-blue"
+            >
+              5
+            </span>
+          </div>
+          <div
+            class="flex justify-between text-sm"
+          >
+            <span
+              class="text-text-secondary"
+            >
+              活跃告警:
+            </span>
+            <span
+              class="text-warning-yellow"
+            >
+              3
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

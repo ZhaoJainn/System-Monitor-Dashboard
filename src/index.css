@@ -1,0 +1,554 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 主题变量 */
+:root {
+  --primary-bg: #0a0e27;
+  --secondary-bg: #1a1d3e;
+  --accent-blue: #00d4ff;
+  --success-green: #00ff88;
+  --warning-yellow: #ffb800;
+  --error-red: #ff4757;
+  --text-primary: #e6eef9;
+  --text-secondary: #9aa5b1;
+  --border-color: #2a2f55;
+}
+
+/* 浅色主题变量 */
+[data-theme="light"] {
+  --primary-bg: #ffffff;
+  --secondary-bg: #f8fafc;
+  --accent-blue: #0066cc;
+  --success-green: #00aa44;
+  --warning-yellow: #cc8800;
+  --error-red: #cc3344;
+  --text-primary: #1a202c;
+  --text-secondary: #4a5568;
+  --border-color: #e2e8f0;
+}
+
+/* 基础样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--primary-bg);
+  color: var(--text-primary);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--secondary-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* TopBar 样式 */
+.topbar {
+  background: var(--secondary-bg);
+  border-bottom: 1px solid var(--border-color);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.topbar-logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--accent-blue);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.topbar-logo:hover {
+  color: var(--success-green);
+}
+
+.status-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.status-indicator.running {
+  background: rgba(0, 255, 136, 0.1);
+  color: var(--success-green);
+  border: 1px solid rgba(0, 255, 136, 0.2);
+}
+
+.status-indicator.paused {
+  background: rgba(255, 184, 0, 0.1);
+  color: var(--warning-yellow);
+  border: 1px solid rgba(255, 184, 0, 0.2);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.status-dot.running {
+  background: var(--success-green);
+}
+
+.status-dot.paused {
+  background: var(--warning-yellow);
+  animation: none;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.control-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-color);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 1rem;
+}
+
+.control-button:hover {
+  background: var(--border-color);
+  color: var(--text-primary);
+  transform: translateY(-1px);
+}
+
+.control-button.active {
+  background: var(--accent-blue);
+  color: white;
+  border-color: var(--accent-blue);
+}
+
+.control-button:active {
+  transform: translateY(0);
+}
+
+.search-container {
+  position: relative;
+  flex: 1;
+  max-width: 400px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  background: var(--primary-bg);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.1);
+}
+
+.search-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.search-clear {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+  transition: all 0.2s ease;
+}
+
+.search-clear:hover {
+  color: var(--text-primary);
+  background: var(--border-color);
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border-color);
+  background: var(--primary-bg);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 1.125rem;
+}
+
+.theme-toggle:hover {
+  background: var(--border-color);
+  color: var(--text-primary);
+  transform: rotate(180deg);
+}
+
+.notification-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border-color);
+  background: var(--primary-bg);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 1.125rem;
+}
+
+.notification-button:hover {
+  background: var(--border-color);
+  color: var(--text-primary);
+}
+
+.notification-badge {
+  position: absolute;
+  top: -0.25rem;
+  right: -0.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  background: var(--error-red);
+  color: white;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-3px); }
+  60% { transform: translateY(-2px); }
+}
+
+.user-avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 2px solid var(--border-color);
+  background: linear-gradient(135deg, var(--accent-blue), var(--success-green));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.user-avatar:hover {
+  border-color: var(--accent-blue);
+  transform: scale(1.05);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .search-container {
+    max-width: 200px;
+  }
+  
+  .status-indicator {
+    display: none;
+  }
+  
+  .topbar-logo {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .search-container {
+    display: none;
+  }
+}
+
+/* 系统监控仪表板响应式布局 */
+/* 桌面布局 - ≥1280px */
+@media (min-width: 1280px) {
+  /* 保持固定尺寸：TopBar 60px，Sidebar 300px */
+  /* 右侧区域自适应，SystemStatus 30%，Visualization 70% */
+  
+  /* 确保布局稳定 */
+  .h-screen {
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* 固定顶部控制台 */
+  .topbar {
+    height: 60px;
+    min-height: 60px;
+    max-height: 60px;
+  }
+  
+  /* 固定左侧边栏 */
+  /* Sidebar宽度在组件内部控制，保持300px */
+}
+
+/* 中等屏幕 - 1024px 到 1279px */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  /* 保持固定尺寸：TopBar 60px，Sidebar 300px */
+  /* 右侧区域自适应，SystemStatus 30%，Visualization 70% */
+  
+  /* 确保布局不破版，可接受降级 */
+  .h-screen {
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* 固定顶部控制台 */
+  .topbar {
+    height: 60px;
+    min-height: 60px;
+    max-height: 60px;
+  }
+  
+  /* 固定左侧边栏 */
+  /* Sidebar宽度在组件内部控制，保持300px */
+  
+  /* 右侧内容区域优化 */
+  .overflow-auto {
+    overflow: auto;
+  }
+  
+  /* 确保内容不溢出 */
+  .min-h-0 {
+    min-height: 0;
+  }
+}
+
+/* 小屏幕 - <1024px */
+@media (max-width: 1023px) {
+  /* 保持固定尺寸，但内容区域进一步优化 */
+  .h-screen {
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* 固定顶部控制台 */
+  .topbar {
+    height: 60px;
+    min-height: 60px;
+    max-height: 60px;
+  }
+  
+  /* 固定左侧边栏 */
+  /* Sidebar宽度在组件内部控制，保持300px */
+  
+  /* 右侧内容区域进一步优化 */
+  .p-4 {
+    padding: 1rem;
+  }
+  
+  .p-6 {
+    padding: 1.5rem;
+  }
+  
+  /* 确保在小屏幕上内容可滚动 */
+  .overflow-auto {
+    overflow: auto;
+  }
+  
+  /* 防止内容溢出 */
+  .min-h-0 {
+    min-height: 0;
+  }
+  
+  /* 文本大小调整 */
+  .text-lg {
+    font-size: 1.125rem;
+  }
+  
+  .text-base {
+    font-size: 1rem;
+  }
+  
+  .text-sm {
+    font-size: 0.875rem;
+  }
+  
+  .text-xs {
+    font-size: 0.75rem;
+  }
+}
+
+/* 超小屏幕 - <768px */
+@media (max-width: 767px) {
+  /* 进一步优化小屏幕显示 */
+  .h-screen {
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* 减少内边距 */
+  .p-4 {
+    padding: 0.75rem;
+  }
+  
+  .p-6 {
+    padding: 1rem;
+  }
+  
+  /* 减少间距 */
+  .space-y-4 > * + * {
+    margin-top: 1rem;
+  }
+  
+  .space-y-6 > * + * {
+    margin-top: 1.5rem;
+  }
+  
+  /* 确保内容可访问 */
+  .overflow-auto {
+    overflow: auto;
+  }
+  
+  /* 文本进一步缩小 */
+  .text-lg {
+    font-size: 1rem;
+  }
+  
+  .text-base {
+    font-size: 0.875rem;
+  }
+  
+  .text-sm {
+    font-size: 0.75rem;
+  }
+}
+
+/* 布局稳定性增强 */
+/* 确保在不同屏幕尺寸下布局不崩溃 */
+.layout-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+}
+
+.sidebar {
+  width: 300px;
+  min-width: 300px;
+  max-width: 300px;
+  overflow-y: auto;
+}
+
+.content-area {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.system-status-area {
+  height: 30%;
+  min-height: 30%;
+  max-height: 30%;
+  overflow: hidden;
+}
+
+.visualization-area {
+  height: 70%;
+  min-height: 70%;
+  max-height: 70%;
+  overflow: hidden;
+}
+
+/* 平滑过渡效果 */
+* {
+  transition: all 0.2s ease-in-out;
+}
+
+/* 防止内容溢出 */
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.overflow-auto {
+  overflow: auto;
+}
+
+.min-h-0 {
+  min-height: 0;
+}
+
+/* 确保网格布局稳定 */
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    gap: 1.5rem;
+  }
+}
